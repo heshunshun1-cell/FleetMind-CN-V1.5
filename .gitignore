@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 配置与系统文件
+.env
+.DS_Store
+
+# 原始业务数据
+*.xlsx
+*.xls
+~$*.xlsx
+data/raw/
+
+# 含真实车牌、司机姓名的处理结果
+data/processed/*.csv
+reports/*.txt
