@@ -17,3 +17,12 @@ data/raw/
 # 含真实车牌、司机姓名的处理结果
 data/processed/*.csv
 reports/*.txt
+
+# SQLite 数据库文件
+data/database/*.db
+data/database/*.db-shm
+data/database/*.db-wal
+
+# 本地开发配置和日志
+.vscode/
+*.log
